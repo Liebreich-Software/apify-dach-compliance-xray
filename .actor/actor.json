@@ -1,7 +1,7 @@
 {
   "actorSpecification": 1,
   "name": "apify-dach-compliance-xray",
-  "title": "DACH Compliance X-Ray: BFSG / WCAG 2.2 AA, § 5 DDG Impressum & Security Headers Auditor",
+  "title": "DACH Compliance X-Ray: BFSG/WCAG, DDG & Security Auditor",
   "description": "Audit DACH domains for BFSG/WCAG 2.2 AA failures, missing Impressum/Datenschutz links (§ 5 DDG) & weak security headers. Score 0-100, risk LOW/MEDIUM/HIGH, fixes per issue. $0.05/domain.",
   "version": "1.0",
   "buildTag": "latest",
